@@ -27,6 +27,8 @@ if ((call TFAR_fnc_haveSWRadio) and {alive TFAR_currentUnit}) then{
 
 	_active_radio_index = 0;
 	_new_radio_index = 0;
+	
+	if (count _radio_list < 2) exitwith {_result};
 
 	{
 		if (_x == _radio) exitWith{
