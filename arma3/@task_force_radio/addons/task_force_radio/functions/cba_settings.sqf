@@ -5,5 +5,6 @@
 ["TF_same_sw_frequencies_for_side", "CHECKBOX", localize "STR_radio_same_sw_frequencies_for_side", "Task Force Arrowhead Radio", false, true] call CBA_Settings_fnc_init;
 ["TF_same_lr_frequencies_for_side", "CHECKBOX", localize "STR_radio_same_lr_frequencies_for_side", "Task Force Arrowhead Radio", false, true] call CBA_Settings_fnc_init;
 ["TF_same_dd_frequencies_for_side", "CHECKBOX", localize "STR_radio_same_dd_frequencies_for_side", "Task Force Arrowhead Radio", false, true] call CBA_Settings_fnc_init;
+["TF_voice_backend", "LIST", [localize "STR_radio_voice_backend", localize "STR_radio_voice_backend_tooltip"], "Task Force Arrowhead Radio", [["teamspeak", "tbdspeak"], ["TeamSpeak", "TBDSpeak"], 0], true] call CBA_Settings_fnc_init;
 // client
 ["TF_default_radioVolume", "SLIDER", localize "STR_radio_default_radioVolume", "Task Force Arrowhead Radio", [1, 9, 9, 0]] call CBA_Settings_fnc_init;

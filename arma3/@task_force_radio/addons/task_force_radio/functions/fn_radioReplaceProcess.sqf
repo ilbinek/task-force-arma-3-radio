@@ -57,7 +57,7 @@ while {true} do {
 		if (isNil "_controlled") then {
 			player setVariable ["tf_controlled_unit", TFAR_currentUnit, true];
 			if (isMultiplayer) then {
-				"task_force_radio_pipe" callExtension (format ["RELEASE_ALL_TANGENTS	%1", name player]);
+				(if (TF_voice_backend == "tbdspeak") then {"tbdspeak_backend"} else {"task_force_radio_pipe"}) callExtension (format ["RELEASE_ALL_TANGENTS	%1", name player]);
 			};
 		};
 	} else {
@@ -65,7 +65,7 @@ while {true} do {
 		if !(isNil "_controlled") then {
 			player setVariable ["tf_controlled_unit", nil, true];
 			if (isMultiplayer) then {
-				"task_force_radio_pipe" callExtension (format ["RELEASE_ALL_TANGENTS	%1", name player]);
+				(if (TF_voice_backend == "tbdspeak") then {"tbdspeak_backend"} else {"task_force_radio_pipe"}) callExtension (format ["RELEASE_ALL_TANGENTS	%1", name player]);
 			};
 		};
 	};

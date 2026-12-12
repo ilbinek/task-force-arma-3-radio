@@ -2479,6 +2479,16 @@ Pojazdy dzielą się na otwarte i zamknięte (izolowane). Jeśli jesteś w zamkn
 					Domyślna głośność radia
 				</Polish>
 			</Key>
+			<Key ID="STR_radio_voice_backend">
+				<Original>
+					Voice backend
+				</Original>
+			</Key>
+			<Key ID="STR_radio_voice_backend_tooltip">
+				<Original>
+					Voice client TFAR talks to. Set by the server for all players.
+				</Original>
+			</Key>
 		</Container>
 	</Package>
 </Project>

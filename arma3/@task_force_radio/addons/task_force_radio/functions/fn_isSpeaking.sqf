@@ -18,4 +18,4 @@
 			hint "You are speaking";
 		};
 */
-(("task_force_radio_pipe" callExtension format ["IS_SPEAKING	%1", name _this]) == "SPEAKING")
+(((if (TF_voice_backend == "tbdspeak") then {"tbdspeak_backend"} else {"task_force_radio_pipe"}) callExtension format ["IS_SPEAKING	%1", name _this]) == "SPEAKING")

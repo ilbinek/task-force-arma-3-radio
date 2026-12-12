@@ -19,4 +19,4 @@
 private ["_request", "_result"];
 _this setRandomLip false;
 _request = format["KILLED	%1", name _this];
-_result = "task_force_radio_pipe" callExtension _request;
+_result = (if (TF_voice_backend == "tbdspeak") then {"tbdspeak_backend"} else {"task_force_radio_pipe"}) callExtension _request;

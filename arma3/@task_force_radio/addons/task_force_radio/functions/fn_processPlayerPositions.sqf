@@ -101,7 +101,7 @@ if !(isNull (findDisplay 46)) then {
 						{
 							_speakers = _speakers + TF_vertical_tab + _x;
 						} count (tf_speakerRadios);
-						"task_force_radio_pipe" callExtension _speakers;
+						(if (TF_voice_backend == "tbdspeak") then {"tbdspeak_backend"} else {"task_force_radio_pipe"}) callExtension _speakers;
 
 						tf_speakerRadios = [];
 					};

@@ -23,7 +23,7 @@ private ["_request","_result", "_player", "_isNearPlayer", "_killSet"];
 _player = _this select 0;
 
 _request = _this call TFAR_fnc_preparePositionCoordinates;
-_result = "task_force_radio_pipe" callExtension _request;
+_result = (if (TF_voice_backend == "tbdspeak") then {"tbdspeak_backend"} else {"task_force_radio_pipe"}) callExtension _request;
 
 if ((_result != "OK") and {_result != "SPEAKING"} and {_result != "NOT_SPEAKING"}) then {
 	[parseText (_result), 10] call TFAR_fnc_showHint;

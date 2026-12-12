@@ -16,4 +16,4 @@
  	Example:
 		call TFAR_fnc_isTeamSpeakPluginEnabled;
 */
-("task_force_radio_pipe" callExtension "TS_INFO	PING") == "PONG"
+((if (TF_voice_backend == "tbdspeak") then {"tbdspeak_backend"} else {"task_force_radio_pipe"}) callExtension "TS_INFO	PING") == "PONG"

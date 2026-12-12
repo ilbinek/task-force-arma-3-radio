@@ -16,4 +16,4 @@
  	Example:
 		call TFAR_fnc_getTeamSpeakServerName;
 */
-"task_force_radio_pipe" callExtension "TS_INFO	SERVER"
+(if (TF_voice_backend == "tbdspeak") then {"tbdspeak_backend"} else {"task_force_radio_pipe"}) callExtension "TS_INFO	SERVER"
